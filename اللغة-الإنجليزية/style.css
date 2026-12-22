@@ -1,0 +1,21 @@
+html,body{margin:0;padding:0;background:#121212;color:#eeeeee;}
+body{font-family:"Segoe UI","Tahoma","Arial",sans-serif;font-size:23px;line-height:1.95;padding:24px 34px 80px;}
+a{color:#8ecbff;text-decoration:none;}
+h1{font-size:30px;margin:10px 0 18px;color:#fff;font-weight:600;}
+h2{font-size:26px;margin:26px 0 12px;color:#ffd479;font-weight:600;}
+h3{font-size:24px;margin:20px 0 10px;color:#a8e6a1;font-weight:600;}
+.ln{padding:2px 8px;border-radius:6px;outline:none;}
+.ln:focus{background:#1f3550;outline:2px solid #8ecbff;}
+.en{font-family:"Segoe UI","Calibri","Arial",sans-serif;font-size:22px;line-height:1.7;}
+.hd{padding:4px 8px;outline:none;}
+.hd:focus{background:#3a2f10;outline:2px solid #ffd479;}
+.nav{font-size:21px;color:#ccc;margin-bottom:18px;}
+.fig{background:#20262e;border-right:5px solid #7fb0d8;padding:8px 14px;margin:8px 0;color:#cfe6ff;}
+.tbl{border:1px solid #555;padding:8px 10px;margin:8px 0;}
+.tblrow{padding:2px 6px;outline:none;}
+.tblrow:focus{background:#1f3550;outline:2px solid #8ecbff;}
+.pg{color:#9ad;font-size:20px;margin-top:26px;border-top:1px solid #333;padding-top:8px;}
+.li{padding:6px 10px;margin:4px 0;border-radius:6px;outline:none;}
+.li:focus{background:#1f3550;outline:2px solid #8ecbff;}
+.li a{font-size:23px;}
+.small{color:#aaa;font-size:19px;}
