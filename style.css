@@ -1,0 +1,10 @@
+html,body{margin:0;padding:0;background:#12161c;color:#e8eef5;font-family:"Segoe UI","Tahoma",sans-serif;font-size:20px;line-height:1.9}
+.wrap{max-width:60rem;margin:0 auto;padding:1.2rem 1.4rem 3rem}
+h1{font-size:1.6rem;margin:.4em 0 .6em;color:#ffd479}
+h2{font-size:1.3rem;margin:1.4em 0 .3em;color:#9fd0ff}
+.ln{padding:.35em .6em;border-radius:.4em;outline:none}
+.ln:focus,.ln:focus-visible{background:#1d2a38;box-shadow:0 0 0 2px #4d8fd6 inset}
+a{color:#8fc7ff;text-decoration:none}
+a:focus,a:focus-visible{background:#1d2a38;box-shadow:0 0 0 2px #4d8fd6 inset;border-radius:.4em}
+.small{font-size:.85rem;color:#9aa7b4;padding:.3em .6em}
+.card{border:1px solid #2b3947;border-radius:.7em;padding:.9em 1.1em;margin:1.1em 0}
