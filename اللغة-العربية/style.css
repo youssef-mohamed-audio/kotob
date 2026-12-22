@@ -1,0 +1,19 @@
+html{background:#121212}
+body{background:#121212;color:#f2f2f2;font-family:"Sakkal Majalla","Traditional Arabic","Amiri","Segoe UI",serif;font-size:23px;line-height:2;margin:0;padding:0}
+.wrap{max-width:900px;margin:0 auto;padding:24px 20px 80px}
+h1{font-size:30px;color:#ffd54a;line-height:1.6;margin:10px 0 18px}
+h2{font-size:26px;color:#9fd4ff;line-height:1.7;margin:18px 0 10px}
+a{color:#9fd4ff}
+a:focus,button:focus,.ln:focus,.hd:focus{outline:3px solid #ffd54a;outline-offset:3px;background:#242424}
+.ln{display:block;padding:4px 8px;border-radius:6px;margin:2px 0}
+.ln:focus{background:#242424}
+.hd{color:#9fd4ff;font-size:20px;padding:6px 8px;border-bottom:1px solid #333;margin-bottom:14px}
+.small{color:#c9c9c9;font-size:19px;border-top:1px solid #333;margin-top:22px;padding-top:8px}
+nav{display:flex;gap:14px;flex-wrap:wrap;margin:26px 0 6px;font-size:21px}
+nav a{text-decoration:none;border:1px solid #444;padding:8px 14px;border-radius:8px}
+nav a:focus{border-color:#ffd54a}
+.pg{font-size:20px;color:#8f8f8f;margin:6px 0}
+p{font-size:21px;line-height:1.9}
+.card{border:1px solid #333;border-radius:10px;padding:10px 16px;margin:12px 0}
+.card a{font-size:22px;text-decoration:none}
+.nw{white-space:nowrap}
